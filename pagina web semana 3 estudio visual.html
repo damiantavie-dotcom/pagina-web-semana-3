@@ -1,0 +1,55 @@
+index.html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NovaWeb | Agencia Digital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">NovaWeb</div>
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Transformamos tus ideas en realidades digitales</h1>
+            <p>Expertos en desarrollo web y diseño UX/UI.</p>
+        </section>
+
+        <section id="servicios" class="servicios">
+            <h2>Nuestros Servicios</h2>
+            <div class="contenedor-cards">
+                <div class="card"><h3>Desarrollo Web</h3><p>Sitios modernos y rápidos.</p></div>
+                <div class="card"><h3>Diseño UX/UI</h3><p>Interfaces pensadas en el usuario.</p></div>
+                <div class="card"><h3>Marketing</h3><p>Estrategias de crecimiento real.</p></div>
+            </div>
+        </section>
+
+        <section id="contacto" class="contacto">
+            <h2>Contáctanos</h2>
+            <form id="formulario">
+                <input type="text" id="campoNombre" placeholder="Nombre completo" required>
+                <input type="email" id="campoEmail" placeholder="Correo electrónico" required>
+                <textarea id="campoMensaje" placeholder="Cuéntanos sobre tu proyecto" required></textarea>
+                <button type="submit" id="btnEnviar">Enviar Mensaje</button>
+            </form>
+            <div id="mensajeResultado"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 NovaWeb - Proyecto Taller de Plataformas Web AIEP</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
